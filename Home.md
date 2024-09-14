@@ -53,6 +53,11 @@
 
 13) -> **git remote add origin https://github.com/harii00/Git_Workshop.git**
 
-    ->
+    -> **git branch -M main**
 
-    ->
+    -> **git branch**
+
+    -> **git push -u origin main**
+
+
+![image](https://github.com/user-attachments/assets/9eaac75e-2563-43e9-9aaf-5aaab4b13c65)
