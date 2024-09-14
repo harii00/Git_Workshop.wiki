@@ -53,11 +53,46 @@
 
 13) -> **git remote add origin https://github.com/harii00/Git_Workshop.git**
 
+       This is used to link your local Git repository(repo in your system) to a remote repository hosted on GitHub.
+
+       `git remote add`: This adds a new remote repository to your local Git repository. A remote is a version of your project that is hosted on the 
+        internet or another network. Typically, it's used for collaboration with others.
+
+       `origin`: This is the name you are giving to the remote repository. "origin" is a common convention for naming the primary remote repository, but 
+        you can name it anything.
+
     -> **git branch -M main**
+
+       
+       the above command is used to change the branch from **master** to **main**
 
     -> **git branch**
 
+       the above command shows the branch in which the repository is present
+
     -> **git push -u origin main**
+
+       to push your local branch to a remote repository and set up tracking so future pushes and pulls are easier.
 
 
 ![image](https://github.com/user-attachments/assets/9eaac75e-2563-43e9-9aaf-5aaab4b13c65)
+
+
+14) **git branch --help** command is used to direct us to the branch manual page where you can see the various options of the **branch**
+
+
+
+15) how to collaborate with others in a project 
+
+--> open a repository --> go to settings --> go to collaborators --> add people --> Search by username, full name, or email
+
+
+
+
+
+git la erkanave irutha todo la 5th point add pannirukka
+
+
+![image](https://github.com/user-attachments/assets/265441f8-f285-4205-8902-4424e47f9f20)
+
+
